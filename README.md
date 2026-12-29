@@ -63,3 +63,7 @@ Never upload your API key or ".env" file to GitHub.
 Anam Sayyad
 
 AI/ML Project | 2026
+
+## 📸 Application Preview
+
+![Cognisense Demo](cognisense-demo.png)
